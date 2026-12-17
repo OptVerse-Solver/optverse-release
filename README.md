@@ -74,9 +74,11 @@ uv pip install --python .venv\Scripts\python.exe .\optverse\dist\optvpy-3.9.1-cp
 .\.venv\Scripts\python.exe .\optverse\examples\python\lp1.py
 ```
 
-安装 `optvpy 3.9.1` 请使用上面的随包 wheel。未指定版本的 PyPI 安装命令可能安装旧版。
+也可从正式 PyPI 安装 / Alternatively, install from [PyPI](https://pypi.org/project/optvpy/3.9.1/)：
 
-Use the bundled wheel for `optvpy 3.9.1`. An unpinned install from PyPI may select an older release.
+```bash
+uv pip install --index-url https://pypi.org/simple "optvpy==3.9.1"
+```
 
 ## 使用许可 / Licensing
 
