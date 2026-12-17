@@ -20,7 +20,7 @@
 
 参考手册 / Reference manuals：[中文](https://optverse-user-manual.readthedocs.io/zh-cn/latest/) · [English](https://optverse-user-manual.readthedocs.io/en/latest/)
 
-在线手册可能对应较早版本，本版安装步骤见下文。 / The online manuals may cover an earlier release. Follow the steps below for this version.
+3.9.1 安装指南 / Installation guide · [中文](https://optverse-user-manual.readthedocs.io/zh-cn/latest/manual_text/installation.html) · [English](https://optverse-user-manual.readthedocs.io/en/latest/manual_text/installation.html)
 
 ## 安装 / Installation
 
