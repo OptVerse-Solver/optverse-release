@@ -2,7 +2,7 @@
 
 华为天筹求解器标准版 / Huawei OptVerse Solver Standard Edition
 
-**3.9.1** · **LP / MILP / QP / SOCP / NLP / CP**<br>
+**3.9.3** · **LP / MILP / QP / SOCP / NLP / CP**<br>
 **SDK**：C++ · Python（CPython 3.10–3.13）<br>
 **Utilities**：IIS · Feas-Relax · Callbacks · Sensitivity analysis · Multi-objective · General constraints
 
@@ -12,15 +12,15 @@
 
 | 平台 / Platform | 安装包 / Package |
 | --- | --- |
-| Linux x86_64 | [tar.gz](https://github.com/OptVerse-Solver/optverse-release/releases/download/v3.9.1/optverse.3.9.1-141185951.linux.x86_64.tar.gz) |
-| Linux ARM64 (aarch64) | [tar.gz](https://github.com/OptVerse-Solver/optverse-release/releases/download/v3.9.1/optverse.3.9.1-141185951.linux.aarch64.tar.gz) |
-| Windows x86_64（预览 / Preview） | [zip](https://github.com/OptVerse-Solver/optverse-release/releases/download/v3.9.1/optverse.3.9.1.windows.zip) |
+| Linux x86_64 | [tar.gz](https://github.com/OptVerse-Solver/optverse-release/releases/download/v3.9.3/optverse.3.9.3-141876758.linux.x86_64.tar.gz) |
+| Linux ARM64 (aarch64) | [tar.gz](https://github.com/OptVerse-Solver/optverse-release/releases/download/v3.9.3/optverse.3.9.3-141876758.linux.aarch64.tar.gz) |
+| Windows x86_64（预览 / Preview） | [zip](https://github.com/OptVerse-Solver/optverse-release/releases/download/v3.9.3/optverse.3.9.3.windows.zip) |
 
-[最新版本 / Latest release](https://github.com/OptVerse-Solver/optverse-release/releases/latest) · [本版 SHA-256 / Checksums](https://github.com/OptVerse-Solver/optverse-release/releases/tag/v3.9.1#sha256)
+[最新版本 / Latest release](https://github.com/OptVerse-Solver/optverse-release/releases/latest) · [本版 SHA-256 / Checksums](https://github.com/OptVerse-Solver/optverse-release/releases/tag/v3.9.3#sha256)
 
 参考手册 / Reference manuals：[中文](https://optverse-user-manual.readthedocs.io/zh-cn/latest/) · [English](https://optverse-user-manual.readthedocs.io/en/latest/)
 
-3.9.3 在线安装指南（与本页 3.9.1 安装包版本不同） / Online installation guide for 3.9.3 (different from the 3.9.1 packages on this page) · [中文](https://optverse-user-manual.readthedocs.io/zh-cn/latest/manual_text/installation.html) · [English](https://optverse-user-manual.readthedocs.io/en/latest/manual_text/installation.html)
+3.9.3 安装指南 / Installation guide · [中文](https://optverse-user-manual.readthedocs.io/zh-cn/latest/manual_text/installation.html) · [English](https://optverse-user-manual.readthedocs.io/en/latest/manual_text/installation.html)
 
 ## 安装 / Installation
 
@@ -31,7 +31,7 @@ If you use a license file, replace the example path with its actual location. Ot
 Linux x86_64；ARM64 请将包名中的 `x86_64` 替换为 `aarch64`。 / On Linux x86_64; use `aarch64` for ARM64.
 
 ```bash
-tar -xzf optverse.3.9.1-141185951.linux.x86_64.tar.gz
+tar -xzf optverse.3.9.3-141876758.linux.x86_64.tar.gz
 export LD_LIBRARY_PATH="$PWD/optverse/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 export OPTV_LICENSE_FILE="/absolute/path/Optverse.lic"
 
@@ -43,7 +43,7 @@ export OPTV_LICENSE_FILE="/absolute/path/Optverse.lic"
 Windows 操作系统安装流程。 / On Windows.
 
 ```powershell
-Expand-Archive -Path .\optverse.3.9.1.windows.zip -DestinationPath .\optverse
+Expand-Archive -Path .\optverse.3.9.3.windows.zip -DestinationPath .\optverse
 $env:PATH = "$((Resolve-Path .\optverse\bin).Path);$env:PATH"
 $env:OPTV_LICENSE_FILE = "C:\licenses\Optverse.lic"
 
@@ -62,7 +62,7 @@ Linux：
 
 ```bash
 uv venv --python 3.12 .venv
-uv pip install --python .venv/bin/python ./optverse/dist/optvpy-3.9.1-cp312-cp312-manylinux_2_27_x86_64.whl
+uv pip install --python .venv/bin/python ./optverse/dist/optvpy-3.9.3-cp312-cp312-manylinux_2_27_x86_64.whl
 .venv/bin/python ./optverse/examples/python/lp1.py
 ```
 
@@ -70,15 +70,13 @@ Windows PowerShell：
 
 ```powershell
 uv venv --python 3.12 .venv
-uv pip install --python .venv\Scripts\python.exe .\optverse\dist\optvpy-3.9.1-cp312-cp312-win_amd64.whl
+uv pip install --python .venv\Scripts\python.exe .\optverse\dist\optvpy-3.9.3-cp312-cp312-win_amd64.whl
 .\.venv\Scripts\python.exe .\optverse\examples\python\lp1.py
 ```
 
-也可从正式 PyPI 安装 / Alternatively, install from [PyPI](https://pypi.org/project/optvpy/3.9.1/)：
+安装 `optvpy 3.9.3` 请使用上面的随包 wheel。未指定版本的 PyPI 安装命令可能安装旧版。
 
-```bash
-uv pip install --index-url https://pypi.org/simple "optvpy==3.9.1"
-```
+Use the bundled wheel for `optvpy 3.9.3`. An unpinned install from PyPI may select an older release.
 
 ## 使用许可 / Licensing
 
@@ -86,5 +84,5 @@ uv pip install --index-url https://pypi.org/simple "optvpy==3.9.1"
 
 Use of the solver and SDKs is governed by the EULA for this version and your applicable license. Contact the team for licensing questions.
 
-- **求解器与 SDK / Solver & SDKs**：[EULA 中文](licenses/3.9.1/optv-eula_cn.pdf) · [English](licenses/3.9.1/optv-eula_en.pdf)
+- **求解器与 SDK / Solver & SDKs**：[EULA 中文](licenses/3.9.3/optv-eula_cn.pdf) · [English](licenses/3.9.3/optv-eula_en.pdf)
 - **公开文档 / Public documentation**：[Apache 2.0](docs/LICENSE)，不含求解器、SDK、EULA 和另有许可的第三方内容。 / Excludes the solver, SDKs, EULA, and separately licensed third-party content.
